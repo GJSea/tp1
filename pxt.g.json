@@ -1,0 +1,19 @@
+{
+    "name": "jacdac-touchpressure",
+    "version": "0.0.0",
+    "description": "A touch pressure sensor.",
+    "files": [
+        "constants.ts",
+        "client.g.ts"
+    ],
+    "supportedTargets": [
+        "microbit",
+        "arcade",
+        "maker",
+        "calliopemini"
+    ],
+    "dependencies": {
+        "core": "*",
+        "jacdac": "github:microsoft/pxt-jacdac"
+    }
+}

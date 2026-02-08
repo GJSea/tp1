@@ -1,0 +1,21 @@
+{
+  "name": "jacdac-touchpressure",
+  "version": "1.9.32",
+  "description": "Jacdac touch pressure service",
+  "dependencies": {
+    "core": "*",
+    "jacdac": "github:microsoft/pxt-jacdac"
+  },
+  "files": [
+    "constants.ts",
+    "client.g.ts",
+    "_locales/de/jacdac-potentiometer-strings.json"
+  ],
+  "supportedTargets": [
+    "arcade",
+    "maker",
+    "microbit",
+    "calliopemini"
+  ],
+  "preferredEditor": "tsprj"
+}
